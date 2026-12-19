@@ -46,6 +46,8 @@ node /path/to/vefkit/dist/cli.js archive --dry-run --verbose
 
 - **No runtime dependencies.** vefkit installs in a second and has nothing to
   audit. If a change seems to need a package, open an issue first.
+  [`test/package.test.ts`](test/package.test.ts) fails if a runtime dependency or
+  an install script is added.
 - **Sources are read-only.** Nothing in `archive` may write to, or delete from,
   a source folder.
 - **A secret is never printed or committed**, including in tests. Build fake
