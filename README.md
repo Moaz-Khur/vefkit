@@ -156,6 +156,17 @@ work in the archive repo is left alone.
 `CLAUDE.md`, skills and `.mcp.json`. See [ROADMAP.md](ROADMAP.md) and the
 live [public roadmap board](https://github.com/orgs/VefkHQ/projects/2).
 
+## First contribution?
+
+First-time contributors are welcome, and you will get help in the issue thread.
+
+- Pick from the [`good first issue`](https://github.com/VefkHQ/vefkit/labels/good%20first%20issue)
+  list, read [CONTRIBUTING.md](CONTRIBUTING.md), or browse the
+  [roadmap board](https://github.com/orgs/VefkHQ/projects/2).
+- To claim an issue, comment on it and mention the maintainer; you get assigned.
+- A good first issue is sized for an afternoon and names the files to touch.
+- Setup is three commands: `npm install`, `npm test`, `npm run build`.
+
 ## Contributing
 
 Issues labelled [`good first issue`](https://github.com/VefkHQ/vefkit/labels/good%20first%20issue)
