@@ -79,6 +79,9 @@ Keep commits focused; a PR may have several.
 5. CI must be green. A maintainer reviews, usually within a few days.
    Small follow-up fixes go on the same branch; no force-push needed, we squash on merge.
 
+Merged contributors are added to the Contributors list in the README by the
+maintainer at release time.
+
 ## Reporting bugs and ideas
 
 Use the issue templates. For a bug, the output of the command with `--verbose`

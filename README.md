@@ -169,6 +169,19 @@ npm test        # type-checks, then runs the node:test suite
 npm run build   # emits dist/
 ```
 
+## Contributors
+
+Thank you to everyone who has built vefkit.
+
+<a href="https://github.com/VefkHQ/vefkit/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=VefkHQ/vefkit" alt="Avatars of the people who have contributed to vefkit">
+</a>
+
+- [@mydd7](https://github.com/mydd7): UTF-16 and BOM decoding before the secret scan (#76) and the skipped-files summary (#66)
+- [@sapeya-dev](https://github.com/sapeya-dev): Telegram bot token (#75) and Twilio API key SID (#63) secret rules
+- [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): the `vefkit-allow-next-line` marker (#46)
+- [@2k5shubham](https://github.com/2k5shubham): the public roadmap board link (#45)
+
 ## License
 
 MIT © [VEFK HQ](https://github.com/VefkHQ)
